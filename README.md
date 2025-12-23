@@ -1,7 +1,7 @@
 # 🧙‍♂️ Nicholas · Apprentice of Code
 
 > A frontend-focused fullstack student on a grand quest to build magical & clean user-friendly web apps.  
-> Looking for LIA (internship) and junior roles – help me build my future :)
+> I'm always on the hunt for new challenges and opportunities to grow as a developer. Feel free to reach out if you want to connect or collaborate on something exciting!
 > 
 > My Portfolio → https://kaigan-portfolio.vercel.app/
 > 
