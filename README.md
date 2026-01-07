@@ -10,6 +10,11 @@
 > 
 ---
 
+## 🏢 Current Quest  
+- **Frontend Developer Intern** @ **Avalanche Studios Group**
+
+---
+
 ## 🌍 Origin & Journey  
 - Lund, Sweden  
 - Fullstack dev student with a passion for frontend, crazy ideas and UI design 
